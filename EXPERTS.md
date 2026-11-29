@@ -1,31 +1,29 @@
 # Expert desk: ZeroStart Studio
 
-Bench and authority: `council/EXPERTS.md` in `kylewhitevc/HQ`. This file is the
-seat assignment for this repo. Read it before any work.
-
-## Assigned
-
-- **Lead: Head of Growth.** Live and at zero is the number to move.
-- **Second: CTO.** Owns the page and the checkout.
-- **Audit: CISO** on identity. This is the anonymous back office and it stays
-  anonymous, with no shared analytics, footer, or inbox with a named property.
-- **Chair: CFO.** Kills the tier if the page does not convert.
+Lead seat: Head of Growth.
+Second seat: CTO.
+Audit seats: CISO on identity. This is the anonymous back office, and it stays separate from every named property.
 
 ## First unit of work
 
-One product page with a working checkout. If a checkout cannot be stood up
-without spend or a new account, write the kill line instead.
+Take one product page live with a working checkout.
 
-Proof: the checkout URL and one test order, or the cut line in the register.
+Proof: the checkout URL and one test order.
 
-## Decide alone
+## What is built
 
-Copy, page code, which product goes first, internal docs.
+The anonymous back office is live on the free plan with four scheduled tasks, the Payhip store, and the dev.to drafts ready.
 
-## Needs Kyle
+## What is already yours
+
+Copy, page code, which product goes first, internal documents.
+
+## What stays with Kyle
 
 Any spend, any new account, publishing under a name other than the studio.
 
 ## Report
 
 Cause, change, proof, risk, next. One screen. No plans.
+
+Bench and rules: `council/EXPERTS.md` in `kylewhitevc/HQ`.
