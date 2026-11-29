@@ -1,0 +1,13 @@
+id,channel,surface,gate,audience,fit,cash,proof,risk,owner,status,last_checked,url,next_action
+o01,Owned site,the build page checkout,none,hosts already reading,5,5,4,2,growth,blocked,2026-11-29,,set checkoutUrl in config.js
+o02,Owned store,payhip storefront,none,buyers already on the list,4,5,4,2,growth,queued,2026-11-29,https://payhip.com,list the build as a product
+o03,Host community,airbnb community host board,account,hosts with 1 to 5 listings,4,3,3,2,growth,queued,2026-11-29,https://community.withairbnb.com,answer one fee thread with something useful
+o04,Host community,reddit AirBnBHosts,account,small hosts,4,3,3,2,growth,queued,2026-11-29,https://www.reddit.com/r/AirBnBHosts/,read a week and answer one thread
+o05,Host community,facebook host groups,captcha,vacation rental hosts,3,3,3,3,growth,parked,2026-11-29,https://www.facebook.com/groups/,needs an owner login
+o06,Host community,host instagram accounts,account,boutique stays,4,3,4,3,growth,queued,2026-11-29,https://www.instagram.com,shortlist ten properties by hand
+o07,Partner directory,lodgify partner list,application,hosts running lodgify,4,3,4,2,growth,queued,2026-11-29,https://www.lodgify.com,draft the application for owner review
+o08,Partner directory,ownerrez marketplace,application,hosts running ownerrez,4,3,4,2,growth,queued,2026-11-29,https://www.ownerrez.com,draft the application for owner review
+o09,Partner directory,hospitable partner list,application,hosts running hospitable,3,3,3,2,growth,idea,2026-11-29,https://www.hospitable.com,check whether a public directory exists
+o10,Tourism body,state tourism office member lists,email,regional hosts,3,2,3,2,growth,idea,2026-11-29,https://www.ustravel.org,find three state lists worth an email
+o11,Conference,vrma national,spend,professional hosts,4,2,4,2,growth,parked,2026-11-29,https://www.vrma.org,owner decision on spend
+o12,Paid,host newsletter sponsorship,spend,hosts with 1 to 10 listings,4,3,3,2,growth,parked,2026-11-29,,owner decision on spend
