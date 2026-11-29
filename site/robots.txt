@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Nothing to disallow. No admin paths, no staging routes.
