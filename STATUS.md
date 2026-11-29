@@ -11,9 +11,17 @@ Recorded state: **BUILT, NOT PUBLISHED.**
 
 ## Proof
 
-- Site serves locally and every page returns 200. See the run line in this repo.
-- `python3 tools/check-site.py` resolves every internal link and image.
-- `python3 tools/voice-check.py` exits 0 on the shipped copy.
+Checked 29 November 2026, on `main` at the commit below.
+
+```
+python3 tools/voice-check.py   -> 17 files checked, 0 failures, exit 0
+python3 tools/check-site.py    -> 7 pages, all links resolve, exit 0
+python3 tools/score.py         -> 12 rows ranked, exit 0
+```
+
+Routes served from `0.0.0.0:3000`, all 200: `/`, `/the-build.html`, `/studio.html`, `/legal/terms.html`, `/legal/privacy.html`, `/legal/refunds.html`, `/404.html`, plus the stylesheet, both scripts, the favicon and `robots.txt`.
+
+Not checked: the site rendered in a browser, a real payment, and a public host. No form or checkout was exercised because the checkout link is still empty.
 
 ## What blocks the public URL
 
@@ -22,7 +30,7 @@ The site is finished. The host is not, and the choice of host is an owner call.
 | Route | State | Consequence |
 |---|---|---|
 | GitHub Pages, this repo | Blocked: current plan does not support Pages for a private repository | Needs the repo made public, or a paid plan |
-| GitHub Pages, public repo | Available on the free plan | URL would carry the owner's handle, which the identity rule forbids |
+| GitHub Pages, public repo | Available on the free plan | URL would carry the owner's handle, and every file in this repo becomes public, including `docs/IDENTITY.md`. Strip the internal docs first |
 | Cloudflare Pages | No account or zone on the connected credentials | Needs an account |
 | Hugging Face Space | Available | Publishes under the owner's own name and orgs, which breaks the anonymity rule |
 | A new host account | Not created | A new account is an owner decision |
