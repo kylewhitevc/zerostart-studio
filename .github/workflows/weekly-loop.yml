@@ -1,0 +1,38 @@
+name: weekly search loop
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  open:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const day = new Date().toISOString().slice(0, 10);
+            const body = [
+              "Ninety minutes. The loop is done when three messages exist that did not exist before.",
+              "",
+              "- [ ] Refresh the register, add two surfaces (`ops/opportunities.csv`)",
+              "- [ ] Score it: `python3 tools/score.py`",
+              "- [ ] Pick the top three that are not gated",
+              "- [ ] Send one message per name, read the property page first",
+              "- [ ] Log the outcome, move the status",
+              "",
+              "Gates that need the owner: `captcha`, `spend`, `application`.",
+              "Proof to paste here: the three names and the three messages."
+            ].join("\n");
+
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Search loop ${day}`,
+              body
+            });
