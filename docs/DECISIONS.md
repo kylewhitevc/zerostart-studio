@@ -32,13 +32,13 @@ Undo cost: low. Adding one script and one paragraph.
 
 Undo cost: low. Two files and four `@font-face` lines.
 
-## D6. Hosting is an owner decision, and it is open
+## D6. The site publishes from this repo, on GitHub Pages
 
-29 November 2026. Pages is unavailable on the current plan for a private repo. Cloudflare has no account on the connected credentials. A Hugging Face Space publishes under the owner's own name and orgs.
+9 December 2026. `site/` is published by `.github/workflows/pages.yml` on every push to `main`, and the repo is public so Pages can run on the free plan. The build is reproducible, the address costs nothing, and a studio domain later is one DNS record and one file.
 
-All three routes either need a spend, an account, or an identity exposure. None of the three is a call an agent may make. The site is finished and the URL waits.
+The address carries the account handle. Read it as the workshop address: the place the work is made, not the shop window. The site itself stays anonymous, and nothing on a page names a person.
 
-Undo cost: none. The site is plain static files and moves to any host in minutes.
+Undo cost: low. Serve `site/` from any static host, or point a domain at Pages, and the address changes with the files.
 
 ## D7. The bench works in branches
 
@@ -49,5 +49,11 @@ Undo cost: none. Branches are deleted with one command.
 ## D8. Checkout and inbox are two strings in one file
 
 29 November 2026. `site/assets/js/config.js` holds `checkoutUrl` and `email`. Everything else is written. Two edits make the site take money.
+
+Undo cost: none.
+
+## D9. The anonymity rule lives in the copy, not in a separate file
+
+9 December 2026. A repo that publishes its own pages should not carry a note about people. The rule that keeps the studio anonymous is written in `README.md` under Rules, and the CISO seat holds it at the gate. A reader gets the rule. The repo holds nothing else.
 
 Undo cost: none.

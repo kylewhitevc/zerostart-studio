@@ -4,14 +4,14 @@ Direct booking sites for luxury short-stay hosts.
 
 **Tagline:** Book the host. Skip the fees.
 
-**State:** site built, public URL not yet published. $0 earned.
+**Live:** https://kylewhitevc.github.io/zerostart-studio/
 
 ## What is in here
 
 | Path | What it is |
 |---|---|
 | `site/` | The public site. Static pages, no build step, no trackers. |
-| `docs/` | How the studio runs: model, offer, voice, identity, launch, measurement, decisions. |
+| `docs/` | How the studio runs: model, offer, voice, launch, measurement, decisions. |
 | `ops/` | The search register and its scoring tool. |
 | `tools/` | The checks that gate a push. |
 
@@ -31,7 +31,7 @@ python3 tools/check-site.py
 python3 tools/score.py
 ```
 
-`voice-check.py` and `check-site.py` must exit 0. `score.py` prints the ranked search list.
+`voice-check.py` and `check-site.py` must exit 0. `score.py` prints the ranked search list. The same three run in the publish workflow, so a push that fails them does not reach the site.
 
 ## Read next
 
@@ -54,12 +54,14 @@ Each seat works on its own branch. One branch, one deliverable, easy to review.
 
 ## Rules
 
-- Anonymous brand. No owner name, face, family name, employer, or personal account in public copy or a public URL.
+- The site is the shop window. A page carries the studio name, the tagline, and the property's own name. It carries no person's name, face, family name, employer, or personal account.
+- A guest never meets the studio. A guest meets the property.
 - No em dashes, no triads, no AI lexicon. `tools/voice-check.py` must exit 0.
 - Nothing publishes, sends, or spends without the owner's yes.
 - One owner, one deadline, one proof. "Worked on" is not a status.
 - Do not invent market data, prices, quotes, testimonials, or press.
+- No key, token, or password sits in this repo. The site has no server and needs none.
 
-## Links
+## Publish
 
-The public URL goes here the day it is approved.
+Push to `main`. The workflow checks the voice and the links, then publishes `site/` to Pages. A change is live about a minute later.

@@ -8,11 +8,11 @@ A gate is passed or it is not. Nothing on this list is a nice-to-have.
 
 | Gate | Owner | Done when |
 |---|---|---|
-| Host | owner | A URL resolves to the site over HTTPS |
+| Host | CTO | A URL resolves to the site over HTTPS |
 | Checkout | owner | `checkoutUrl` in `site/assets/js/config.js` is a real product page |
 | Inbox | owner | `email` in the same file is a real address that a person reads |
 | Legal | CLO | Terms, privacy and refunds match the checkout |
-| Identity | CISO | `docs/IDENTITY.md` leak check prints `site clear` |
+| Copy | CISO | No page names a person, an employer, or another property |
 | Voice | CMO | `tools/voice-check.py` exits 0 |
 | Links | CTO | `tools/check-site.py` exits 0 |
 

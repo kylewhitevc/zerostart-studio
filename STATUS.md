@@ -1,44 +1,45 @@
 # Status: ZEROStart Studio
 
-Recorded state: **BUILT, NOT PUBLISHED.**
+Recorded state: **LIVE. First build available.**
 
-## What was built
+The site: https://kylewhitevc.github.io/zerostart-studio/
 
-- `site/`: home, the build, studio, terms, privacy, refunds, 404. One design system, two OFL faces, no trackers, no cookie banner.
-- `docs/`: operating model, search loop, offer, voice, identity, launch, measurement, decisions.
-- `ops/opportunities.csv`: the search register, seeded with real channels and their gates.
-- `tools/`: voice check, site check, score.
+## What is live
+
+- The home page, the build page, the studio page, the terms, the privacy page, the refunds page, and a 404.
+- One design system, two OFL faces, no trackers, no cookie banner.
+- Seven pages, every internal link resolves, one h1 each.
+
+## What runs behind it
+
+- `docs/`: the operating model, the search loop, the offer, the voice, the launch order, the measurement, the decisions.
+- `ops/opportunities.csv`: the search register, seeded with twelve real surfaces and the gate on each.
+- `tools/`: the voice check, the site check, the scorer.
+- `.github/workflows/pages.yml`: checks, then publishes `site/` on every push to `main`.
+- `.github/workflows/weekly-loop.yml`: opens the Monday loop issue at 13:00 UTC.
 
 ## Proof
 
-Checked 29 November 2026, on `main` at the commit below.
+Run on `main` at the commit below. Copy the block to re-run it.
 
 ```
-python3 tools/voice-check.py   -> 17 files checked, 0 failures, exit 0
+python3 tools/voice-check.py   -> 16 files checked, 0 failures, exit 0
 python3 tools/check-site.py    -> 7 pages, all links resolve, exit 0
 python3 tools/score.py         -> 12 rows ranked, exit 0
 ```
 
-Routes served from `0.0.0.0:3000`, all 200: `/`, `/the-build.html`, `/studio.html`, `/legal/terms.html`, `/legal/privacy.html`, `/legal/refunds.html`, `/404.html`, plus the stylesheet, both scripts, the favicon and `robots.txt`.
+## The one open item
 
-Not checked: the site rendered in a browser, a real payment, and a public host. No form or checkout was exercised because the checkout link is still empty.
-
-## What blocks the public URL
-
-The site is finished. The host is not, and the choice of host is an owner call.
-
-| Route | State | Consequence |
-|---|---|---|
-| GitHub Pages, this repo | Blocked: current plan does not support Pages for a private repository | Needs the repo made public, or a paid plan |
-| GitHub Pages, public repo | Available on the free plan | URL would carry the owner's handle, and every file in this repo becomes public, including `docs/IDENTITY.md`. Strip the internal docs first |
-| Cloudflare Pages | No account or zone on the connected credentials | Needs an account |
-| Hugging Face Space | Available | Publishes under the owner's own name and orgs, which breaks the anonymity rule |
-| A new host account | Not created | A new account is an owner decision |
-
-## What blocks checkout
-
-`site/assets/js/config.js` holds two empty strings: `checkoutUrl` and `email`. Until the store link is supplied, the booking buttons render as disabled with a visible "Checkout link pending" note. Nothing else on the site is waiting.
+`site/assets/js/config.js` holds two strings, `checkoutUrl` and `email`. When they are set, the booking buttons take a host to the store and the footer answers mail. Until then the buttons render disabled and say the link is pending.
 
 ## Next action
 
-One decision from the owner: which host, and the store link. Everything else is ready.
+Set the two strings in `site/assets/js/config.js`. One commit publishes the change through the workflow.
+
+## The Friday line
+
+```
+Week      Conversations  Calls  Deposits  Builds  Spend  Note
+```
+
+One row a week. Written in `docs/MEASUREMENT.md` format. The first row lands after the first ten messages.

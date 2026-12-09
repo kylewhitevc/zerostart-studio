@@ -37,7 +37,7 @@ Take one build page live with a working checkout.
 
 Proof: the public URL, the checkout link, and one test order.
 
-Status: the page exists and is checked. The URL and the checkout link are owner decisions, recorded in `STATUS.md`.
+Status: the page is live at https://kylewhitevc.github.io/zerostart-studio/. The checkout link is the next unit, recorded in `STATUS.md`.
 
 ## What is already yours
 
@@ -51,4 +51,4 @@ Any spend, any new account, publishing, sending, and any public appearance of a 
 
 Cause, change, proof, risk, next. One screen. No plans.
 
-Bench and estate rules: `council/EXPERTS.md` in `kylewhitevc/HQ`.
+Bench rules, decision rights and the report format live in `docs/OPERATING-MODEL.md`.
