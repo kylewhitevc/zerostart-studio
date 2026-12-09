@@ -28,6 +28,8 @@ python3 tools/check-site.py    -> 7 pages, all links resolve, exit 0
 python3 tools/score.py         -> 12 rows ranked, exit 0
 ```
 
+On the public address, 9 December 2026: the seven routes, the stylesheet, both scripts, the favicon and `robots.txt` answer 200. A missing path answers 404 with the studio page. Port 80 answers 301 to HTTPS.
+
 ## The one open item
 
 `site/assets/js/config.js` holds two strings, `checkoutUrl` and `email`. When they are set, the booking buttons take a host to the store and the footer answers mail. Until then the buttons render disabled and say the link is pending.
