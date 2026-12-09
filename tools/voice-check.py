@@ -13,7 +13,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_PATHS = ["site", "docs", "README.md", "STATUS.md", "EXPERTS.md"]
+DEFAULT_PATHS = ["site", "docs", "README.md", "STATUS.md", "EXPERTS.md", "RUN.md"]
 SKIP_DIRS = {".git", "node_modules", "assets"}
 # The voice doc quotes every banned word on purpose, so it is never scanned.
 SKIP_FILES = {"VOICE.md"}
